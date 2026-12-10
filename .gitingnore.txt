@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Node.js
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.local
+
+# IDE
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db

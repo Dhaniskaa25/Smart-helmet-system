@@ -3,6 +3,7 @@
  * Leaflet.js Interactive Real-time Map & Sensor Visualization
  */
 
+const BACKEND_BASE_URL = "http://127.0.0.1:8000";
 const BACKEND_BASE_URL = window.location.origin.startsWith('http') 
   ? window.location.origin 
   : "http://127.0.0.1:8000";
